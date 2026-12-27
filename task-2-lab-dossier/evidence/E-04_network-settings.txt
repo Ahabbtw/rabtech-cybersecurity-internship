@@ -1,0 +1,31 @@
+Captured: 2026-12-27 19:00:51 +02:00
+Command:  VBoxManage showvminfo LAB-01; VBoxManage showvminfo LAB-02
+
+LAB-01
+NIC 1:                       MAC: 08002724980D, Attachment: NAT, Cable connected: on, Trace: off (file: none), Type: 82540EM, Reported speed: 0 Mbps, Boot priority: 0, Promisc Policy: deny, Bandwidth group: none
+NIC 1 Settings:
+NIC 1 Rule(0):   name = web, protocol = tcp, host ip = 127.0.0.1, host port = 8080, guest ip = 10.0.2.15, guest port = 80
+NIC 2:                       disabled
+NIC 3:                       disabled
+NIC 4:                       disabled
+NIC 5:                       disabled
+NIC 6:                       disabled
+NIC 7:                       disabled
+NIC 8:                       disabled
+Clipboard Mode:              disabled
+Drag and drop Mode:          disabled
+Shared folders:              <none>
+
+LAB-02
+NIC 1:                       MAC: 080027FAFB66, Attachment: Host-only Interface 'VirtualBox Host-Only Ethernet Adapter #2', Cable connected: on, Trace: off (file: none), Type: 82540EM, Reported speed: 0 Mbps, Boot priority: 0, Promisc Policy: deny, Bandwidth group: none
+NIC 2:                       disabled
+NIC 3:                       disabled
+NIC 4:                       disabled
+NIC 5:                       disabled
+NIC 6:                       disabled
+NIC 7:                       disabled
+NIC 8:                       disabled
+Clipboard Mode:              disabled
+Drag and drop Mode:          disabled
+Shared folders:              <none>
+

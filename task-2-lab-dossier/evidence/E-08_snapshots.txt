@@ -1,0 +1,9 @@
+Captured: 2026-12-27 19:00:51 +02:00
+Command:  VBoxManage snapshot LAB-01 list; VBoxManage snapshot LAB-02 list
+
+LAB-01
+   Name: clean-baseline (UUID: cebf3ac9-a70f-4364-953c-fe3db594abd4) *
+
+LAB-02
+   Name: clean-baseline (UUID: 3ec0cd76-f949-43e4-abce-74c564f02ad3) *
+

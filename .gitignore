@@ -1,0 +1,12 @@
+# VM disks, downloads and raw evidence never belong in this repository.
+*.vdi
+*.vmdk
+*.vbox*
+*.ova
+*.zip
+*.pcap
+*.pcapng
+raw/
+diagnostics/
+download/
+vms/

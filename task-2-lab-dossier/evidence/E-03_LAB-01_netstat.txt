@@ -1,0 +1,4 @@
+Captured: 2026-12-27 18:59:48 +02:00
+Command:  netstat -ano | findstr :8080 | findstr LISTENING
+
+  TCP    127.0.0.1:8080         0.0.0.0:0              LISTENING       27804

@@ -1,0 +1,8 @@
+Captured: 2026-12-27 19:00:51 +02:00
+Command:  Get-FileHash metasploitable-linux-2.0.0.zip
+
+File:    metasploitable-linux-2.0.0.zip
+Source:  https://downloads.sourceforge.net/project/metasploitable/Metasploitable2/metasploitable-linux-2.0.0.zip
+MD5:     abb0a95bd4422397ed235a7284e2ed7f
+SHA-256: 2ae8788e95273eee87bd379a250d86ec52f286fa7fe84773a3a8f6524085a1ff
+VirtualBox: 7.2.4r170995

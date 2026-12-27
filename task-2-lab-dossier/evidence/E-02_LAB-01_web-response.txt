@@ -1,0 +1,6 @@
+Captured: 2026-12-27 18:59:44 +02:00
+Command:  GET http://127.0.0.1:8080/dvwa/login.php
+
+Status: 200
+Title:  Damn Vulnerable Web App (DVWA) - Login
+Server: Apache/2.2.8 (Ubuntu) DAV/2
