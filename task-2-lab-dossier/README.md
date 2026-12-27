@@ -382,5 +382,5 @@ During the first build on 27 December, VirtualBox gave the host-only network the
 
 | Role | Name | Confirms | Signature and date |
 | --- | --- | --- | --- |
-| Tester | Abdelrahman Ahab | I have read this dossier and will test only LAB-01 and LAB-02 under these rules | Not signed yet |
-| Owner of the host computer | To be completed | I own this computer and allow the lab and tests described here to run on it | Not signed yet |
+| Tester | Abdelrahman Ahab | I have read this dossier and will test only LAB-01 and LAB-02 under these rules | Abdelrahman Ahab, 27 December 2026 |
+| Owner of the host computer | Abdelrahman Ahab | I own this computer and allow the lab and tests described here to run on it | Abdelrahman Ahab, 27 December 2026 |
